@@ -41,3 +41,6 @@ jobs:
         with:
           args: --verbose './**/*.md'
           fail: true
+        with:
+          args: --config lychee.toml --verbose './**/*.md'
+          fail: true
